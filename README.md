@@ -10,6 +10,11 @@ Battery Discharge Monitor 是一个基于 Windows 托盘的电池功率监控工
 - 支持开机静默启动
 - 固定日志目录，便于跨版本保留历史记录
 
+## Release Versions
+
+- [V1](https://github.com/Liuuoo/Battery-Discharge-Monitor/releases/tag/V1): 便携版（self-contained），内置 .NET 运行时，可直接运行。
+- [V2](https://github.com/Liuuoo/Battery-Discharge-Monitor/releases/tag/V2): 不包含 .NET 的版本（framework-dependent），体积更小，运行前需要先安装 .NET 8 Desktop Runtime。
+
 ## Requirements
 
 - Windows 10 / 11
@@ -49,7 +54,10 @@ Battery Discharge Monitor 是一个基于 Windows 托盘的电池功率监控工
 
 ```bash
 dotnet build BatteryPowerLogger.csproj
+# 便携版（包含 .NET）
 dotnet publish BatteryPowerLogger.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
+# 非便携版（不包含 .NET）
+dotnet publish BatteryPowerLogger.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true
 ```
 
 ## Credits & Third-Party Libraries
