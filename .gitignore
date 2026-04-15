@@ -1,0 +1,30 @@
+# Build artifacts
+bin/
+obj/
+
+# Publish outputs
+publish/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs and runtime data
+logs/
+*.log
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# NuGet
+packages/
+*.nupkg
